@@ -1,9 +1,3 @@
----
-title: Well-Architected Framework
-description: Well-Architected Framework describes five pillars of cost optimization, operational excellence, performance efficiency, reliability, and security, that result in a high quality and scalable cloud architecture.
-author: Matthew Romero, Technical Product Marketing Manager
----
-
 # Get started with the Skytap Well-Architected Framework 
 
 The Skytap Well-Architected Framework helps you get started with several different guides. This article groups the guides to help you find the one that best aligns with the current state of your workloads and goals in moving to Skytap on Azure.
